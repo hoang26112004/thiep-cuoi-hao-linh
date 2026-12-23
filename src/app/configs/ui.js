@@ -27,8 +27,20 @@ const weddingInfo = [
     time: {
       date: "01/01",
       year: "2027",
-      time: "11:00",
+      time: "10:00",
       full: "Thứ sáu, Ngày 1 Tháng 1 năm 2027",
+    },
+    address: "Thôn Vạc, xã Đường An, thành phố Hải Phòng",
+    street: "Thôn Vạc, xã Đường An, thành phố Hải Phòng",
+    phone: "086 9330375",
+    posision: "bottom left",
+  },
+  {
+    time: {
+      date: "02/01",
+      year: "2027",
+      time: "10:00",
+      full: "Thứ bảy, Ngày 2 Tháng 1 năm 2027",
     },
     address: "Thôn Vạc, xã Đường An, thành phố Hải Phòng",
     street: "Thôn Vạc, xã Đường An, thành phố Hải Phòng",
@@ -101,7 +113,7 @@ const profileSection = {
 
 const invitationSection = {
   imgs: ["/photos/08-doi-1.jpg", "/photos/01-bia.jpg", "/photos/14-doi-7.jpg"],
-  activeDay: 1,
+  activeDays: [1, 2],
 };
 
 // album section

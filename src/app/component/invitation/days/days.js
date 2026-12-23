@@ -4,7 +4,9 @@ import { daysInMonth } from "@/app/configs/ui";
 
 const cx = classNames.bind(styles);
 
-function Days({ title = "Month", activeDay = 1 }) {
+function Days({ title = "Month", activeDay = 1, activeDays }) {
+  const highlightedDays = activeDays || [activeDay];
+
   return (
     <div className={cx("wrapper")}>
       <h2 className={cx("title")}>{title}</h2>
@@ -18,7 +20,7 @@ function Days({ title = "Month", activeDay = 1 }) {
                   <span
                     className={cx(
                       "day-number",
-                      activeDay === day && "active-day"
+                      highlightedDays.includes(day) && "active-day"
                     )}
                     key={index}
                   >

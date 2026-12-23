@@ -23,7 +23,13 @@ function Intro({ handleOpen, name = "Mọi người" }) {
           </div>
           <div className={cx("right")}>
             <div className={cx("text-box")}>
-              <p className={cx("date")}>{weddingInfo[0].time.full}</p>
+              <div className={cx("date-box")}>
+                {weddingInfo.map((info) => (
+                  <p className={cx("date")} key={info.time.date}>
+                    {info.time.full}
+                  </p>
+                ))}
+              </div>
               <div className={cx("name-box")}>
                 <h3 className={cx("name")} style={{ marginTop: "-40px" }}>
                   {introSection.brideFirstLetter}

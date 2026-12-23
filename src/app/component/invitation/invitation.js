@@ -10,8 +10,6 @@ import { useInView } from "framer-motion";
 const cx = classNames.bind(styles);
 
 function Invitation() {
-  const wedInfo = weddingInfo[0];
-
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true });
   return (
@@ -43,17 +41,20 @@ function Invitation() {
           <img className={cx("img")} src={invitationSection.imgs[2]} />
         </div>
       </div>
-      <Days title="Tháng 1" activeDay={invitationSection.activeDay} />
-      <Infomation
-        img={wedInfo.img}
-        title={wedInfo.title}
-        date={wedInfo.date}
-        time={wedInfo.time}
-        address={wedInfo.address}
-        street={wedInfo.street}
-        phone={wedInfo.phone}
-        posision={wedInfo.posision}
-      />
+      <Days title="Tháng 1" activeDays={invitationSection.activeDays} />
+      {weddingInfo.map((wedInfo) => (
+        <Infomation
+          key={wedInfo.time.date}
+          img={wedInfo.img}
+          title={wedInfo.title}
+          date={wedInfo.date}
+          time={wedInfo.time}
+          address={wedInfo.address}
+          street={wedInfo.street}
+          phone={wedInfo.phone}
+          posision={wedInfo.posision}
+        />
+      ))}
     </div>
   );
 }

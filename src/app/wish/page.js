@@ -1,18 +1,5 @@
-import { metaData } from "../configs/ui";
-import Wish from "../pages/wish";
+import { redirect } from "next/navigation";
 
-export async function generateMetadata({ params, searchParams }, parent) {
-  const previousImages = (await parent).openGraph?.images || [];
-
-  return {
-    title: metaData.wish.title,
-    openGraph: {
-      images: [metaData.wish.graphImage, ...previousImages],
-    },
-  };
+export default function Page() {
+  redirect("/");
 }
-function Page() {
-  return <Wish />;
-}
-
-export default Page;

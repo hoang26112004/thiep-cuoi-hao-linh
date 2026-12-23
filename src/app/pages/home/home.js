@@ -5,7 +5,6 @@ import Invitation from "@/app/component/invitation";
 import { useSearchParams } from "next/navigation";
 import { useContext, useEffect, useState } from "react";
 import Profile from "@/app/component/profile";
-import GuestBook from "@/app/component/guestbook";
 import Album from "@/app/component/album";
 import Intro from "@/app/component/intro/intro";
 import { animateScroll as scroll } from "react-scroll";
@@ -60,7 +59,6 @@ export default function Home() {
           </PaperText>
           <Invitation />
           <Album name={name}></Album>
-          <GuestBook fName={name} />
           <Timer />
           <Final />
           <Footer />
