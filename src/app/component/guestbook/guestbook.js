@@ -3,7 +3,6 @@ import classNames from "classnames/bind";
 import { useInView } from "framer-motion";
 
 import { useEffect, useRef, useState } from "react";
-import Gift from "../gift";
 import Sad from "@/app/icons/sad";
 import Angry from "@/app/icons/angry";
 import Love from "@/app/icons/love";
@@ -24,7 +23,6 @@ function GuestBook({ fName }) {
   const viewRef = useRef();
   const isInView = useInView(ref, { once: true });
   const isInViewBox = useInView(viewRef, { once: false });
-  const [isOpenGift, setIsOpenGift] = useState(false);
   const router = useRouter();
 
   const [name, setName] = useState("");
@@ -176,17 +174,6 @@ function GuestBook({ fName }) {
           Gửi lời nhắn
           {renderIcon(willArrive)}
         </button>
-        {/* <button
-          className={cx("btn")}
-          style={{
-            transform: isInView ? "translateY(0)" : "translateY(80px)",
-            opacity: isInView ? 1 : 0,
-            transition: "all 1s cubic-bezier(0.17, 0.55, 0.55, 1) 0.3s",
-          }}
-          onClick={() => setIsOpenGift(true)}
-        >
-          Mừng cưới
-        </button> */}
         <button
           className={cx("btn")}
           style={{
@@ -202,12 +189,6 @@ function GuestBook({ fName }) {
         </button>
       </div>
       <Confetti active={active} config={configConfetti} />
-
-      {/* {isOpenGift && (
-        <div className={cx("overlay")}> */}
-      <Gift onClose={() => setIsOpenGift(false)} />
-      {/* </div>
-      )} */}
     </div>
   );
 }

@@ -6,14 +6,7 @@ function Footer() {
   return (
     <div className={cx("wrapper")}>
       <p className={cx("text")}>
-        Created by{" "}
-        <a
-          className={cx("link")}
-          href="https://www.facebook.com/profile.php?id=100015195702096"
-          target="_blank"
-        >
-          Danh Tuấn
-        </a>
+        Created by EM Hoàng
       </p>
       <p className={cx("text2")}>Thank you for watching . I Hope You Like It</p>
     </div>

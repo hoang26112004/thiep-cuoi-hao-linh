@@ -3,7 +3,7 @@ import { metaData } from "./configs/ui";
 export async function generateMetadata({ params, searchParams }, parent) {
   const previousImages = (await parent).openGraph?.images || [];
 
-  const name = searchParams.name || "You";
+  const name = searchParams.name || "Mọi người";
   return {
     title: `${metaData.main.title} ${name}`,
     openGraph: {

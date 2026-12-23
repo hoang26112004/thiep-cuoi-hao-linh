@@ -25,55 +25,54 @@ const configConfetti = {
 const weddingInfo = [
   {
     time: {
-      date: "22/12",
-      year: "2024",
+      date: "01/01",
+      year: "2027",
       time: "11:00",
-      full: "Chủ nhật, Ngày 22 Tháng 12 năm 2024",
+      full: "Thứ sáu, Ngày 1 Tháng 1 năm 2027",
     },
-    address: "Tổ 23A , xã tân lập , huyện đồng phú , tỉnh bình phước",
-    street: "Tổ 23A , xã tân lập , huyện đồng phú , tỉnh bình phước",
-    phone: "0375 889 827",
+    address: "Thôn Vạc, xã Đường An, thành phố Hải Phòng",
+    street: "Thôn Vạc, xã Đường An, thành phố Hải Phòng",
+    phone: "086 9330375",
     posision: "bottom left",
   },
 ];
 
-// December
+// January 2027
 const daysInMonth = [
   {
     title: "mon",
-    days: [0, 2, 9, 16, 23, 30],
-  },
-  {
-    title: "tue",
-    days: [0, 3, 10, 17, 24, 31],
-  },
-  {
-    title: "wed",
     days: [0, 4, 11, 18, 25, 0],
   },
   {
-    title: "thu",
+    title: "tue",
     days: [0, 5, 12, 19, 26, 0],
   },
   {
-    title: "fri",
+    title: "wed",
     days: [0, 6, 13, 20, 27, 0],
   },
   {
+    title: "thu",
+    days: [0, 7, 14, 21, 28, 0],
+  },
+  {
+    title: "fri",
+    days: [1, 8, 15, 22, 29, 0],
+  },
+  {
     title: "sat",
-    days: [0, 7, 14, 21, 27, 0],
+    days: [2, 9, 16, 23, 30, 0],
   },
   {
     title: "sun",
-    days: [1, 8, 15, 22, 29, 0],
+    days: [3, 10, 17, 24, 31, 0],
   },
 ];
 
 // invitation intro (first section)
 const introSection = {
-  mainImage:
-    "https://res.cloudinary.com/do6sozxbo/image/upload/f_auto,q_auto/v1/wedding5/e3",
-  brideFirstLetter: "T",
+  mainImage: "/photos/01-bia.jpg",
+  brideFirstLetter: "L",
   groomFirstLetter: "H",
 };
 
@@ -85,15 +84,15 @@ const profileSection = {
   profiles: [
     {
       title: "bride",
-      name: "Trần Thị Thúy",
-      avatar: `${cdnLink}/bride6`,
-      images: [`${cdnLink}/bride4`, `${cdnLink}/bride7`],
+      name: "Vũ Thị Diệu Linh",
+      avatar: "/photos/02-co-dau.jpg",
+      images: ["/photos/12-doi-5.jpg", "/photos/18-cuoi-3.jpg"],
     },
     {
       title: "groom",
-      name: "Lang Mạnh Hùng",
-      avatar: `${cdnLink}/groom2`,
-      images: [`${cdnLink}/groom3`, `${cdnLink}/groom1`],
+      name: "Lê Phong Hào",
+      avatar: "/photos/17-cuoi-2.jpg",
+      images: ["/photos/11-doi-4.jpg", "/photos/08-doi-1.jpg"],
     },
   ],
 };
@@ -101,43 +100,43 @@ const profileSection = {
 // invitation section
 
 const invitationSection = {
-  imgs: [`${cdnLink}/e7`, `${cdnLink}/e4`, `${cdnLink}/e6`],
-  activeDay: 22,
+  imgs: ["/photos/08-doi-1.jpg", "/photos/01-bia.jpg", "/photos/14-doi-7.jpg"],
+  activeDay: 1,
 };
 
 // album section
 
 const albumSection = {
   images: [
-    `${cdnLink}/e1`,
-    `${cdnLink}/e3`,
-    `${cdnLink}/e4`,
-    `${cdnLink}/e5`,
-    `${cdnLink}/e7`,
-    `${cdnLink}/e8`,
+    "/photos/08-doi-1.jpg",
+    "/photos/09-doi-2.jpg",
+    "/photos/10-doi-3.jpg",
+    "/photos/11-doi-4.jpg",
+    "/photos/13-doi-6.jpg",
+    "/photos/15-doi-8.jpg",
   ],
 };
 
 // guestbook section
 
 const guestbookSection = {
-  image: `${cdnLink}/e5`,
-  time: "12/12/2024",
+  image: "/photos/12-doi-5.jpg",
+  time: "01/01/2027",
 };
 
 // gift section
 
 const giftSection = {
   image:
-    "https://res.cloudinary.com/do6sozxbo/image/upload/v1730383598/wedding5/am3.jpg",
+    "/photos/20-share.jpg",
   brideBank: {
-    name: "Trần Thị Thuý",
+    name: "Vũ Thị Diệu Linh",
     bankName: "Vietinbank ",
     qr: images.qr2.default.src,
     bankNumber: "107880386791",
   },
   groomBank: {
-    name: "Lang Mạnh Hùng",
+    name: "Lê Phong Hào",
     bankName: "MB BANK",
     qr: images.qr.default.src,
     bankNumber: "9999999996654",
@@ -147,9 +146,9 @@ const giftSection = {
 // timer
 const timerSection = {
   weddingTime: {
-    year: 2024,
-    day: 22,
-    month: 12,
+    year: 2027,
+    day: 1,
+    month: 1,
   },
 };
 
@@ -157,19 +156,19 @@ const timerSection = {
 
 const finalSection = {
   images: [
-    `${cdnLink}/final1`,
-    `${cdnLink}/final2`,
-    `${cdnLink}/final3`,
-    `${cdnLink}/final4`,
+    "/photos/16-cuoi-1.jpg",
+    "/photos/17-cuoi-2.jpg",
+    "/photos/18-cuoi-3.jpg",
+    "/photos/19-cuoi-4.jpg",
   ],
 };
 
 // Album Page
 
 const albumPage = {
-  topImage: `${cdnLink}/aland3`,
-  bottomImage: `${cdnLink}/aland2`,
-  mainImage: `${cdnLink}/e1`,
+  topImage: "/photos/13-doi-6.jpg",
+  bottomImage: "/photos/19-cuoi-4.jpg",
+  mainImage: "/photos/20-share.jpg",
 };
 
 const albumA = [
@@ -177,12 +176,12 @@ const albumA = [
     imgs: [
       {
         id: 1,
-        img: `${cdnLink}/e1`,
+        img: "/photos/08-doi-1.jpg",
       },
 
       {
         id: 2,
-        img: `${cdnLink}/e4`,
+        img: "/photos/09-doi-2.jpg",
       },
     ],
   },
@@ -191,11 +190,11 @@ const albumA = [
     imgs: [
       {
         id: 3,
-        img: `${cdnLink}/e3`,
+        img: "/photos/10-doi-3.jpg",
       },
       {
         id: 4,
-        img: `${cdnLink}/e5`,
+        img: "/photos/11-doi-4.jpg",
       },
     ],
   },
@@ -204,11 +203,11 @@ const albumA = [
     imgs: [
       {
         id: 5,
-        img: `${cdnLink}/e6`,
+        img: "/photos/12-doi-5.jpg",
       },
       {
         id: 6,
-        img: `${cdnLink}/e7`,
+        img: "/photos/13-doi-6.jpg",
       },
     ],
   },
@@ -217,11 +216,11 @@ const albumA = [
     imgs: [
       {
         id: 7,
-        img: `${cdnLink}/e8`,
+        img: "/photos/14-doi-7.jpg",
       },
       {
         id: 8,
-        img: `${cdnLink}/groom3`,
+        img: "/photos/15-doi-8.jpg",
       },
     ],
   },
@@ -232,7 +231,7 @@ const albumB = [
     imgs: [
       {
         id: 9,
-        img: `${cdnLink}/e9`,
+        img: "/photos/16-cuoi-1.jpg",
       },
     ],
   },
@@ -241,7 +240,7 @@ const albumB = [
     imgs: [
       {
         id: 10,
-        img: `${cdnLink}/e13`,
+        img: "/photos/17-cuoi-2.jpg",
       },
     ],
   },
@@ -249,7 +248,7 @@ const albumB = [
     imgs: [
       {
         id: 11,
-        img: `${cdnLink}/e10`,
+        img: "/photos/18-cuoi-3.jpg",
       },
     ],
   },
@@ -257,7 +256,7 @@ const albumB = [
     imgs: [
       {
         id: 12,
-        img: `${cdnLink}/e11`,
+        img: "/photos/19-cuoi-4.jpg",
       },
     ],
   },
@@ -268,7 +267,7 @@ const albumC = [
     imgs: [
       {
         id: 13,
-        img: `${cdnLink}/e15`,
+        img: "/photos/01-bia.jpg",
       },
     ],
   },
@@ -276,7 +275,7 @@ const albumC = [
     imgs: [
       {
         id: 14,
-        img: `${cdnLink}/e14`,
+        img: "/photos/02-co-dau.jpg",
       },
     ],
   },
@@ -284,7 +283,7 @@ const albumC = [
     imgs: [
       {
         id: 15,
-        img: `${cdnLink}/e16`,
+        img: "/photos/20-share.jpg",
       },
     ],
   },
@@ -292,7 +291,7 @@ const albumC = [
     imgs: [
       {
         id: 16,
-        img: `${cdnLink}/e17`,
+        img: "/photos/14-doi-7.jpg",
       },
     ],
   },
@@ -302,26 +301,26 @@ const albums = [...albumA, ...albumB, ...albumC]; // for preview
 
 const metaData = {
   main: {
-    title: "Báo Hỉ Hùng - Thúy | Kính Mời",
+    title: "Báo Hỉ Hào - Linh | Kính Mời",
     graphImage:
-      "https://res.cloudinary.com/do6sozxbo/image/upload/v1730558395/wedding5/land.jpg",
+      "/photos/20-share.jpg",
   },
 
   wish: {
-    title: "Tất cả lời chúc dành cho Hùng - Thúy",
+    title: "Tất cả lời chúc dành cho Hào - Linh",
     graphImage:
-      "https://res.cloudinary.com/do6sozxbo/image/upload/v1730558395/wedding5/am11.jpg",
+      "/photos/16-cuoi-1.jpg",
   },
 
   invitation: {
     title: "Báo Hỉ | Form Nhập Tên",
     graphImage:
-      "https://res.cloudinary.com/do6sozxbo/image/upload/v1730394150/wedding5_1/a3.jpg",
+      "/photos/01-bia.jpg",
   },
   album: {
-    title: "Album của Hùng - Thúy`",
+    title: "Album của Hào - Linh",
     graphImage:
-      "https://res.cloudinary.com/do6sozxbo/image/upload/v1730558395/wedding5/final3.jpg",
+      "/photos/18-cuoi-3.jpg",
   },
 };
 

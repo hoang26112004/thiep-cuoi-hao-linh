@@ -27,10 +27,10 @@ function Invitation() {
             transition: "all 1s cubic-bezier(0.17, 0.55, 0.55, 1) 0.5s",
           }}
         >
-          <img className={cx("img")} src={invitationSection[1]} />
+          <img className={cx("img")} src={invitationSection.imgs[1]} />
         </div>
         <div className={cx("img-wrap", "center-img")}>
-          <img className={cx("img")} src={invitationSection[0]} />
+          <img className={cx("img")} src={invitationSection.imgs[0]} />
         </div>
         <div
           className={cx("img-wrap")}
@@ -40,10 +40,10 @@ function Invitation() {
             transition: "all 1s cubic-bezier(0.17, 0.55, 0.55, 1) 0.5s  ",
           }}
         >
-          <img className={cx("img")} src={invitationSection[2]} />
+          <img className={cx("img")} src={invitationSection.imgs[2]} />
         </div>
       </div>
-      <Days title="Tháng 12" activeDay={invitationSection.activeDay} />
+      <Days title="Tháng 1" activeDay={invitationSection.activeDay} />
       <Infomation
         img={wedInfo.img}
         title={wedInfo.title}

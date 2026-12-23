@@ -1,8 +1,8 @@
 const wishes = [
   {
     createdAt: 1730869400,
-    name: "Ms Thuý",
-    wish: "Chúc Thuý trăm năm hạnh phúc",
+    name: "Ms Linh",
+    wish: "Chúc Linh trăm năm hạnh phúc",
     isAttend: "yes",
     id: "1",
   },

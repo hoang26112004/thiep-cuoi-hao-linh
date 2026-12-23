@@ -1,0 +1,40 @@
+Copy anh vao thu muc nay: F:\wedding-invitation\public\photos
+
+Dat ten file dung nhu ben duoi. Duoi .jpg hoac .png deu duoc, nhung ten phai giong.
+
+BAT BUOC (20 anh):
+01-bia.jpg              Anh bia luc mo thiep (anh doi)
+02-co-dau.jpg           Anh lon co dau
+03-co-dau-2.jpg         Anh nho co dau 1
+04-co-dau-3.jpg         Anh nho co dau 2
+05-chu-re.jpg           Anh lon chu re
+06-chu-re-2.jpg         Anh nho chu re 1
+07-chu-re-3.jpg         Anh nho chu re 2
+08-doi-1.jpg            Anh doi / album
+09-doi-2.jpg
+10-doi-3.jpg
+11-doi-4.jpg
+12-doi-5.jpg
+13-doi-6.jpg
+14-doi-7.jpg
+15-doi-8.jpg
+16-cuoi-1.jpg           4 anh cuoi trang Thank you
+17-cuoi-2.jpg
+18-cuoi-3.jpg
+19-cuoi-4.jpg
+20-share.jpg            Anh hien khi gui link Zalo/Facebook
+
+NEU CO THEM ANH (khong bat buoc, album se day hon):
+21-doi-9.jpg
+22-doi-10.jpg
+23-doi-11.jpg
+24-doi-12.jpg
+25-doi-13.jpg
+26-doi-14.jpg
+27-doi-15.jpg
+28-doi-16.jpg
+29-album-tren.jpg       Anh ngang dau trang album
+30-album-duoi.jpg       Anh ngang cuoi trang album
+
+Khong can anh QR nua.
+Copy xong thi bao de gan anh vao thiep.
