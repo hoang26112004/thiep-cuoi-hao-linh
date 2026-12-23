@@ -12,7 +12,6 @@ import { animateScroll as scroll } from "react-scroll";
 import PaperText from "@/app/component/paperText/paperText";
 import Footer from "@/app/component/footer";
 import Final from "@/app/component/final";
-import Game from "@/app/component/game";
 import { MultiContext } from "@/app/context";
 import Disk from "@/app/component/disk";
 import Timer from "@/app/component/timer";
@@ -62,7 +61,6 @@ export default function Home() {
           <Invitation />
           <Album name={name}></Album>
           <GuestBook fName={name} />
-          <Game />
           <Timer />
           <Final />
           <Footer />

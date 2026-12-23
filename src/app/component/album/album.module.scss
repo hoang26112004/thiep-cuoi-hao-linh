@@ -89,6 +89,7 @@
     width: 100%;
     height: auto;
     object-fit: cover;
+    object-position: center top;
   }
 }
 
@@ -326,6 +327,7 @@
     border-top: 8px dashed #fff;
     border-bottom: 8px dashed #fff;
     object-fit: cover;
+    object-position: center top;
     filter: grayscale(1);
   }
 }
